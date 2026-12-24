@@ -60,7 +60,7 @@ employee-management-system/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git HusnaAfridi/employee-management-system.git
 ```
 
 **2. Navigate to project directory**
